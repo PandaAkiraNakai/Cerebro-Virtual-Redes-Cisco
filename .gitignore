@@ -1,0 +1,14 @@
+# Estado de workspace de Obsidian (cambia con cada sesión, máquina-específico)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Papelera interna de Obsidian
+.trash/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__MACOSX/
