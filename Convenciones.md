@@ -8,7 +8,7 @@ tags: [cisco, convenciones]
 ⬅ Volver a [[🧠 INICIO]]
 
 ## Idioma y tono
-- Español (Argentina), cercano y directo. Explicar el **porqué**, no solo el comando.
+- Español neutro con tuteo, cercano y directo. Explicar el **porqué**, no solo el comando.
 
 ## 🔑 Contraseñas estándar
 > De la *Guía de Configuración Básica*. Usadas en [[Protección de acceso]].
