@@ -21,16 +21,16 @@ Para **cada equipo**, en este orden:
 
 ## Paso a paso
 
-| # | Paso | Nota |
-|---|---|---|
-| 1 | `hostname` | ver nombres en [[Convenciones]] |
-| 2a | Router: subinterfaces + IP | [[Router-on-a-stick]] |
-| 2b | Router: enlace entre routers | [[Enlace WAN]] |
-| 2c | Router: servidor DHCP | [[DHCP]] |
-| 2d | Router: rutas a redes ajenas | [[Rutas estáticas]] o, dinámico, [[OSPF]] |
-| 2e | Switch: VLANs, trunk, acceso, seguridad de puerto | [[Switch VLAN y port-security]] |
-| 3 | Protección de acceso | [[Protección de acceso]] |
-| 4 | `copy running-config startup-config` | si no, se pierde al reiniciar |
+| #   | Paso                                              | Nota                                      |
+| --- | ------------------------------------------------- | ----------------------------------------- |
+| 1   | `hostname`                                        | ver nombres en [[Convenciones]]           |
+| 2a  | Router: subinterfaces + IP                        | [[Router-on-a-stick]]                     |
+| 2b  | Router: enlace entre routers                      | [[Enlace WAN]]                            |
+| 2c  | Router: servidor DHCP                             | [[DHCP]]                                  |
+| 2d  | Router: rutas a redes ajenas                      | [[Rutas estáticas]] o, dinámico, [[OSPF]] |
+| 2e  | Switch: VLANs, trunk, acceso, seguridad de puerto | [[Switch VLAN y port-security]]           |
+| 3   | Protección de acceso                              | [[Protección de acceso]]                  |
+| 4   | `copy running-config startup-config`              | si no, se pierde al reiniciar             |
 
 > [!important] Regla de oro
 > **Primero conectividad, después seguridad.** Si ponés la seguridad antes y algo falla,
